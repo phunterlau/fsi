@@ -1,13 +1,6 @@
 # fsi — FSI 外语操练技能
 
-<p align="center">
-<pre align="center">
- ▄▄▄▄▄▄  ▄▄▄▄  ▄▄▄▄▄ 
- █      █▀   ▀   █   
- █▄▄▄▄▄ ▀█▄▄▄    █   
- █          ▀█   █   
- █      ▀▄▄▄█▀ ▄▄█▄▄ 
-</pre>
+  <img src="fsi.png" alt="fsi logo" width="320" />
 </p>
 
 <p align="center">

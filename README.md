@@ -1,13 +1,6 @@
 # fsi — FSI Language Drill Skill
 
-<p align="center">
-<pre align="center">
- ▄▄▄▄▄▄  ▄▄▄▄  ▄▄▄▄▄ 
- █      █▀   ▀   █   
- █▄▄▄▄▄ ▀█▄▄▄    █   
- █          ▀█   █   
- █      ▀▄▄▄█▀ ▄▄█▄▄ 
-</pre>
+  <img src="fsi.png" alt="fsi logo" width="320" />
 </p>
 
 <p align="center">
