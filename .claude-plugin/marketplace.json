@@ -1,0 +1,21 @@
+{
+  "name": "fsi",
+  "owner": { "name": "phunterlau", "url": "https://github.com/phunterlau" },
+  "metadata": {
+    "description": "FSI-style foreign language pattern drills inside your coding agent. Substitution drills, transformation drills, spaced repetition, and passive level evaluation — optimized for fast models.",
+    "version": "1.0.0",
+    "repository": "https://github.com/phunterlau/fsi",
+    "documentation": "https://github.com/phunterlau/fsi#readme"
+  },
+  "plugins": [
+    {
+      "name": "fsi",
+      "source": "./",
+      "skills": "./SKILL.md",
+      "agents": [
+        "./AGENTS.md"
+      ],
+      "description": "High-intensity foreign language drills: substitution, transformation, spaced repetition, real-world contextual output, and automatic level progression."
+    }
+  ]
+}

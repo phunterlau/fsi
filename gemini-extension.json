@@ -1,0 +1,10 @@
+{
+  "name": "fsi",
+  "version": "1.0.0",
+  "description": "FSI-style foreign language pattern drills for your coding agent. Turns idle waiting time into language practice with substitution drills, transformation drills, and spaced repetition.",
+  "contextFiles": [
+    "SKILL.md",
+    "AGENTS.md"
+  ],
+  "schemaVersion": "1.0"
+}
